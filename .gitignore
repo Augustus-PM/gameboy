@@ -1,0 +1,8 @@
+target/
+test-roms/
+*.gb
+*.sav
+jniLibs/
+build/
+.gradle/
+local.properties

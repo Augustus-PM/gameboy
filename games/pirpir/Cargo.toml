@@ -1,0 +1,10 @@
+[package]
+name = "pirpir"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+gb-engine = { path = "../../gb_engine" }
+
+[dev-dependencies]
+gb-core = { path = "../../core" }

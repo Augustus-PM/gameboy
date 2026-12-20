@@ -1,0 +1,9 @@
+[package]
+name = "gb-desktop"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+gb-core = { path = "../core" }
+minifb = "0.29"
+cpal = "0.18"

@@ -1,0 +1,3 @@
+[workspace]
+resolver = "3"
+members = ["core", "desktop", "android/rust", "gb_engine", "games/pirpir"]

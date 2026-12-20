@@ -1,0 +1,12 @@
+[package]
+name = "gb-android"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "gb_android"
+crate-type = ["cdylib"]
+
+[dependencies]
+gb-core = { path = "../../core" }
+jni = "0.22"
